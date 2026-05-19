@@ -1,0 +1,2428 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Maggi Shoescare - Jasa Perawatan & Cuci Premium Tasikmalaya</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+  <!--
+  ============================================================
+  INSTRUKSI PENCARIAN ASET OTOMATIS UNTUK AI CODE GENERATOR
+  ============================================================
+  AI WAJIB mencari dan mengganti link gambar di bawah ini
+  dengan aset PNG transparan yang valid dari Unsplash/Pexels:
+
+  1. Efek cipratan air segar di sekitar sepatu:
+     Kata kunci: "water splash png transparent"
+     Sumber: https://unsplash.com atau https://pexels.com
+     Gunakan sebagai overlay di Hero Section (class: .water-effect)
+
+  2. Efek busa pembersih di section keahlian:
+     Kata kunci: "soap bubbles foam transparent"
+     Sumber: https://unsplash.com atau https://pexels.com
+     Gunakan sebagai dekorasi di Benefit Section (class: .foam-bg)
+
+  3. Efek uap/embun segar wangi di Hero Section:
+     Kata kunci: "smoke fog mist transparent"
+     Sumber: https://unsplash.com atau https://pexels.com
+     Gunakan sebagai overlay di Hero Section (class: .mist-effect)
+
+  4. Foto produk utama - sepatu bersih:
+     Kata kunci: "clean sneakers"
+     Sumber: https://unsplash.com
+     Gunakan sebagai gambar utama Hero Section
+
+  5. Foto produk - helm motor:
+     Kata kunci: "motorcycle helmet"
+     Sumber: https://unsplash.com
+     Gunakan di section Why Us / Layanan
+
+  6. Foto produk - tas kulit:
+     Kata kunci: "leather bag"
+     Sumber: https://unsplash.com
+     Gunakan di section Why Us / Layanan
+
+  7. Foto BEFORE - sepatu kotor/bernod:
+     Kata kunci: "dirty sneakers mud stain"
+     Sumber: https://unsplash.com
+     Gunakan di section Before After
+
+  8. Foto AFTER - sepatu bersih/putih bersih:
+     Kata kunci: "clean white sneakers spotless"
+     Sumber: https://unsplash.com
+     Gunakan di section Before After
+  ============================================================
+  -->
+
+  <style>
+    /* ============================
+       1. CUSTOM PROPERTIES
+    ============================ */
+    :root {
+      --primary: #00B986;
+      --primary-dark: #009B6E;
+      --primary-deeper: #007A56;
+      --primary-light: #E6F9F3;
+      --primary-subtle: #CCFBF1;
+      --water-blue: #3B82F6;
+      --water-light: #DBEAFE;
+      --water-pale: #EFF6FF;
+      --sky-light: #F0F9FF;
+      --mint: #A7F3D0;
+      --white: #FFFFFF;
+      --gray-50: #F8FAFC;
+      --gray-100: #F1F5F9;
+      --gray-200: #E2E8F0;
+      --gray-300: #CBD5E1;
+      --gray-400: #94A3B8;
+      --gray-500: #64748B;
+      --gray-600: #475569;
+      --gray-700: #334155;
+      --gray-800: #1E293B;
+      --gray-900: #0F172A;
+      --amber: #F59E0B;
+      --amber-light: #FEF3C7;
+      --red: #EF4444;
+      --red-light: #FEE2E2;
+      --font: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      --shadow-sm: 0 1px 3px rgba(0,0,0,0.06);
+      --shadow-md: 0 4px 16px rgba(0,0,0,0.08);
+      --shadow-lg: 0 12px 40px rgba(0,0,0,0.1);
+      --shadow-primary: 0 8px 30px rgba(0,185,134,0.25);
+      --radius-sm: 8px;
+      --radius-md: 12px;
+      --radius-lg: 20px;
+      --radius-xl: 28px;
+    }
+
+    /* ============================
+       2. RESET & BASE
+    ============================ */
+    *, *::before, *::after {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-size: 16px;
+    }
+
+    body {
+      font-family: var(--font);
+      color: var(--gray-700);
+      background: var(--white);
+      line-height: 1.7;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    ul { list-style: none; }
+
+    /* ============================
+       3. ANIMATIONS
+    ============================ */
+    @keyframes floating {
+      0%, 100% {
+        transform: translateY(0) translateX(0) scale(1);
+        opacity: 0.5;
+      }
+      25% {
+        transform: translateY(-18px) translateX(8px) scale(1.06);
+        opacity: 0.75;
+      }
+      50% {
+        transform: translateY(-8px) translateX(-6px) scale(0.96);
+        opacity: 0.45;
+      }
+      75% {
+        transform: translateY(-25px) translateX(12px) scale(1.03);
+        opacity: 0.65;
+      }
+    }
+
+    @keyframes floating-reverse {
+      0%, 100% {
+        transform: translateY(0) translateX(0) scale(1);
+        opacity: 0.4;
+      }
+      30% {
+        transform: translateY(15px) translateX(-10px) scale(1.04);
+        opacity: 0.65;
+      }
+      60% {
+        transform: translateY(-12px) translateX(6px) scale(0.97);
+        opacity: 0.5;
+      }
+    }
+
+    @keyframes mist-drift {
+      0%, 100% {
+        transform: translateX(-3%) scaleX(1.08);
+        opacity: 0.25;
+      }
+      50% {
+        transform: translateX(3%) scaleX(0.95);
+        opacity: 0.45;
+      }
+    }
+
+    @keyframes mist-drift-reverse {
+      0%, 100% {
+        transform: translateX(4%) scaleX(1.05);
+        opacity: 0.2;
+      }
+      50% {
+        transform: translateX(-4%) scaleX(1.1);
+        opacity: 0.4;
+      }
+    }
+
+    @keyframes pulse-gentle {
+      0%, 100% {
+        box-shadow: 0 0 0 0 rgba(0, 185, 134, 0.45);
+      }
+      50% {
+        box-shadow: 0 0 0 16px rgba(0, 185, 134, 0);
+      }
+    }
+
+    @keyframes rise-in {
+      from {
+        opacity: 0;
+        transform: translateY(30px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    @keyframes water-ripple {
+      0% {
+        transform: scale(0.8);
+        opacity: 0.6;
+      }
+      100% {
+        transform: scale(2.5);
+        opacity: 0;
+      }
+    }
+
+    @keyframes shimmer-line {
+      0% {
+        transform: translateX(-100%);
+      }
+      100% {
+        transform: translateX(200%);
+      }
+    }
+
+    @keyframes arrow-bounce {
+      0%, 100% {
+        transform: translateX(0);
+      }
+      50% {
+        transform: translateX(8px);
+      }
+    }
+
+    /* ============================
+       4. UTILITY CLASSES
+    ============================ */
+    .container {
+      width: 100%;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    .section-label {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      color: var(--primary);
+      background: var(--primary-light);
+      padding: 6px 16px;
+      border-radius: 50px;
+      margin-bottom: 16px;
+    }
+
+    .section-title {
+      font-size: clamp(1.75rem, 4vw, 2.5rem);
+      font-weight: 800;
+      color: var(--gray-900);
+      line-height: 1.2;
+      margin-bottom: 16px;
+    }
+
+    .section-desc {
+      font-size: 1.05rem;
+      color: var(--gray-500);
+      max-width: 640px;
+      line-height: 1.75;
+    }
+
+    .text-gradient {
+      background: linear-gradient(135deg, var(--primary) 0%, var(--water-blue) 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+
+    /* ============================
+       5. DECORATIVE ELEMENTS
+    ============================ */
+    .bubble {
+      position: absolute;
+      border-radius: 50%;
+      pointer-events: none;
+      z-index: 0;
+      border: 1.5px solid rgba(0, 185, 134, 0.15);
+      background: radial-gradient(circle at 30% 30%, rgba(255,255,255,0.8), rgba(0, 185, 134, 0.06));
+      animation: floating ease-in-out infinite;
+    }
+
+    .bubble-blue {
+      border-color: rgba(59, 130, 246, 0.12);
+      background: radial-gradient(circle at 30% 30%, rgba(255,255,255,0.7), rgba(59, 130, 246, 0.05));
+    }
+
+    .water-effect {
+      position: absolute;
+      z-index: 0;
+      pointer-events: none;
+      overflow: hidden;
+    }
+
+    .water-effect::before {
+      content: '';
+      position: absolute;
+      width: 300px;
+      height: 300px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(0,185,134,0.08), transparent 70%);
+      animation: water-ripple 4s ease-out infinite;
+    }
+
+    .foam-bg {
+      position: absolute;
+      z-index: 0;
+      pointer-events: none;
+    }
+
+    .mist-effect {
+      position: absolute;
+      z-index: 1;
+      pointer-events: none;
+      width: 120%;
+      height: 200px;
+      left: -10%;
+      background: linear-gradient(90deg,
+        transparent,
+        rgba(255,255,255,0.4),
+        rgba(230,249,243,0.3),
+        rgba(255,255,255,0.5),
+        transparent
+      );
+      filter: blur(40px);
+      animation: mist-drift 10s ease-in-out infinite;
+    }
+
+    .mist-effect-2 {
+      animation: mist-drift-reverse 12s ease-in-out infinite;
+      opacity: 0.6;
+      top: auto;
+      bottom: 0;
+    }
+
+    .ripple-circle {
+      position: absolute;
+      border: 1.5px solid rgba(0, 185, 134, 0.1);
+      border-radius: 50%;
+      animation: water-ripple 5s ease-out infinite;
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    /* ============================
+       6. NAVIGATION
+    ============================ */
+    .navbar {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      z-index: 1000;
+      padding: 16px 0;
+      transition: all 0.35s ease;
+    }
+
+    .navbar.scrolled {
+      background: rgba(255,255,255,0.92);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      box-shadow: 0 1px 12px rgba(0,0,0,0.06);
+      padding: 10px 0;
+    }
+
+    .navbar .container {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .nav-brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 800;
+      font-size: 1.25rem;
+      color: var(--gray-900);
+    }
+
+    .nav-brand-icon {
+      width: 38px;
+      height: 38px;
+      background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      font-weight: 900;
+      font-size: 0.85rem;
+    }
+
+    .nav-cta {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--primary);
+      color: white;
+      font-weight: 600;
+      font-size: 0.85rem;
+      padding: 10px 20px;
+      border-radius: 50px;
+      transition: all 0.3s ease;
+      border: none;
+      cursor: pointer;
+    }
+
+    .nav-cta:hover {
+      background: var(--primary-dark);
+      transform: translateY(-1px);
+      box-shadow: var(--shadow-primary);
+    }
+
+    .nav-cta svg {
+      width: 16px;
+      height: 16px;
+      fill: currentColor;
+    }
+
+    /* ============================
+       7. HERO SECTION
+    ============================ */
+    .hero {
+      position: relative;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      padding: 120px 0 80px;
+      background: linear-gradient(165deg, #E6F9F3 0%, #F0F9FF 35%, #FFFFFF 65%, #E6F9F3 100%);
+      overflow: hidden;
+    }
+
+    .hero .container {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 60px;
+      align-items: center;
+      position: relative;
+      z-index: 2;
+    }
+
+    .hero-content {
+      animation: rise-in 0.8s ease-out;
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--white);
+      border: 1px solid var(--primary-light);
+      color: var(--primary);
+      font-size: 0.8rem;
+      font-weight: 600;
+      padding: 8px 18px;
+      border-radius: 50px;
+      margin-bottom: 24px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .hero-badge-dot {
+      width: 8px;
+      height: 8px;
+      background: var(--primary);
+      border-radius: 50%;
+      animation: pulse-gentle 2s ease-in-out infinite;
+    }
+
+    .hero-title {
+      font-size: clamp(2.2rem, 5vw, 3.5rem);
+      font-weight: 900;
+      line-height: 1.1;
+      color: var(--gray-900);
+      margin-bottom: 24px;
+      letter-spacing: -0.02em;
+    }
+
+    .hero-desc {
+      font-size: 1.1rem;
+      color: var(--gray-500);
+      line-height: 1.8;
+      margin-bottom: 36px;
+      max-width: 520px;
+    }
+
+    .hero-buttons {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-bottom: 40px;
+    }
+
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      background: var(--primary);
+      color: white;
+      font-family: var(--font);
+      font-weight: 700;
+      font-size: 0.95rem;
+      padding: 16px 32px;
+      border-radius: 50px;
+      border: none;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      animation: pulse-gentle 2.5s ease-in-out infinite;
+    }
+
+    .btn-primary:hover {
+      background: var(--primary-dark);
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-primary);
+    }
+
+    .btn-primary svg {
+      width: 20px;
+      height: 20px;
+      fill: currentColor;
+    }
+
+    .btn-secondary {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--white);
+      color: var(--gray-700);
+      font-family: var(--font);
+      font-weight: 600;
+      font-size: 0.95rem;
+      padding: 16px 28px;
+      border-radius: 50px;
+      border: 1.5px solid var(--gray-200);
+      cursor: pointer;
+      transition: all 0.3s ease;
+    }
+
+    .btn-secondary:hover {
+      border-color: var(--primary);
+      color: var(--primary);
+      background: var(--primary-light);
+    }
+
+    .hero-trust {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-size: 0.85rem;
+      color: var(--gray-400);
+    }
+
+    .hero-trust-avatars {
+      display: flex;
+    }
+
+    .hero-trust-avatars span {
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      border: 2px solid white;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.65rem;
+      font-weight: 700;
+      color: white;
+      margin-left: -8px;
+    }
+
+    .hero-trust-avatars span:first-child { margin-left: 0; background: var(--primary); }
+    .hero-trust-avatars span:nth-child(2) { background: var(--water-blue); }
+    .hero-trust-avatars span:nth-child(3) { background: var(--amber); }
+
+    .hero-visual {
+      position: relative;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      animation: rise-in 0.8s ease-out 0.2s both;
+    }
+
+    .hero-image-wrapper {
+      position: relative;
+      width: 100%;
+      max-width: 480px;
+    }
+
+    .hero-image-main {
+      width: 100%;
+      border-radius: var(--radius-xl);
+      box-shadow: var(--shadow-lg);
+      object-fit: cover;
+      aspect-ratio: 4/5;
+    }
+
+    .hero-image-glow {
+      position: absolute;
+      inset: -20%;
+      background: radial-gradient(circle, rgba(0,185,134,0.15), transparent 60%);
+      z-index: -1;
+      border-radius: 50%;
+    }
+
+    .hero-float-card {
+      position: absolute;
+      background: rgba(255,255,255,0.92);
+      backdrop-filter: blur(12px);
+      border-radius: var(--radius-md);
+      padding: 14px 18px;
+      box-shadow: var(--shadow-md);
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: var(--gray-700);
+    }
+
+    .hero-float-card-1 {
+      top: 10%;
+      right: -10%;
+      animation: floating 5s ease-in-out infinite;
+    }
+
+    .hero-float-card-2 {
+      bottom: 15%;
+      left: -8%;
+      animation: floating-reverse 6s ease-in-out infinite;
+    }
+
+    .float-card-icon {
+      width: 36px;
+      height: 36px;
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .float-card-icon svg {
+      width: 18px;
+      height: 18px;
+    }
+
+    .float-card-icon.green { background: var(--primary-light); color: var(--primary); }
+    .float-card-icon.blue { background: var(--water-light); color: var(--water-blue); }
+
+    .hero-bubbles {
+      position: absolute;
+      inset: 0;
+      z-index: 1;
+      pointer-events: none;
+      overflow: hidden;
+    }
+
+    /* ============================
+       8. BENEFIT SECTION
+    ============================ */
+    .benefit {
+      position: relative;
+      padding: 100px 0;
+      background: var(--white);
+      overflow: hidden;
+    }
+
+    .benefit .section-header {
+      text-align: center;
+      margin-bottom: 60px;
+    }
+
+    .benefit .section-desc {
+      margin: 0 auto;
+    }
+
+    .benefit-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 24px;
+      position: relative;
+      z-index: 2;
+    }
+
+    .benefit-card {
+      background: var(--white);
+      border: 1.5px solid var(--gray-100);
+      border-radius: var(--radius-lg);
+      padding: 32px 24px;
+      text-align: center;
+      transition: all 0.35s ease;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .benefit-card::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 3px;
+      background: linear-gradient(90deg, var(--primary), var(--water-blue));
+      transform: scaleX(0);
+      transition: transform 0.35s ease;
+      transform-origin: left;
+    }
+
+    .benefit-card:hover {
+      border-color: var(--primary-light);
+      transform: translateY(-6px);
+      box-shadow: var(--shadow-lg);
+    }
+
+    .benefit-card:hover::before {
+      transform: scaleX(1);
+    }
+
+    .benefit-icon {
+      width: 64px;
+      height: 64px;
+      margin: 0 auto 20px;
+      border-radius: 16px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .benefit-icon svg {
+      width: 28px;
+      height: 28px;
+    }
+
+    .benefit-icon.icon-1 { background: var(--primary-light); color: var(--primary); }
+    .benefit-icon.icon-2 { background: var(--water-light); color: var(--water-blue); }
+    .benefit-icon.icon-3 { background: var(--amber-light); color: var(--amber); }
+    .benefit-icon.icon-4 { background: #F3E8FF; color: #9333EA; }
+
+    .benefit-card h3 {
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: var(--gray-900);
+      margin-bottom: 10px;
+    }
+
+    .benefit-card p {
+      font-size: 0.88rem;
+      color: var(--gray-500);
+      line-height: 1.65;
+    }
+
+    /* ============================
+       9. WHY US SECTION
+    ============================ */
+    .why-us {
+      position: relative;
+      padding: 100px 0;
+      background: linear-gradient(180deg, var(--gray-50) 0%, var(--white) 100%);
+      overflow: hidden;
+    }
+
+    .why-us .container {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 60px;
+      align-items: center;
+    }
+
+    .why-us-content {
+      position: relative;
+      z-index: 2;
+    }
+
+    .why-us-list {
+      margin-top: 32px;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .why-us-item {
+      display: flex;
+      gap: 16px;
+      align-items: flex-start;
+    }
+
+    .why-us-item-icon {
+      width: 44px;
+      height: 44px;
+      min-width: 44px;
+      border-radius: 12px;
+      background: var(--primary-light);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--primary);
+    }
+
+    .why-us-item-icon svg {
+      width: 20px;
+      height: 20px;
+    }
+
+    .why-us-item h4 {
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--gray-900);
+      margin-bottom: 4px;
+    }
+
+    .why-us-item p {
+      font-size: 0.88rem;
+      color: var(--gray-500);
+      line-height: 1.6;
+    }
+
+    .why-us-gallery {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+      position: relative;
+      z-index: 2;
+    }
+
+    .why-us-gallery-item {
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      box-shadow: var(--shadow-sm);
+      transition: transform 0.4s ease;
+    }
+
+    .why-us-gallery-item:hover {
+      transform: scale(1.03);
+    }
+
+    .why-us-gallery-item:nth-child(2) {
+      margin-top: 40px;
+    }
+
+    .why-us-gallery-item img {
+      width: 100%;
+      aspect-ratio: 3/4;
+      object-fit: cover;
+    }
+
+    /* ============================
+       10. TESTIMONI SECTION
+    ============================ */
+    .testimoni {
+      position: relative;
+      padding: 100px 0;
+      background: var(--white);
+      overflow: hidden;
+    }
+
+    .testimoni .section-header {
+      text-align: center;
+      margin-bottom: 60px;
+    }
+
+    .testimoni .section-desc {
+      margin: 0 auto;
+    }
+
+    .testimoni-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+      position: relative;
+      z-index: 2;
+    }
+
+    .testimoni-card {
+      background: var(--white);
+      border: 1.5px solid var(--gray-100);
+      border-radius: var(--radius-lg);
+      padding: 32px 28px;
+      transition: all 0.35s ease;
+      position: relative;
+    }
+
+    .testimoni-card:hover {
+      border-color: var(--primary-light);
+      box-shadow: var(--shadow-md);
+      transform: translateY(-4px);
+    }
+
+    .testimoni-stars {
+      display: flex;
+      gap: 3px;
+      margin-bottom: 18px;
+    }
+
+    .testimoni-stars svg {
+      width: 16px;
+      height: 16px;
+      fill: var(--amber);
+    }
+
+    .testimoni-card blockquote {
+      font-size: 0.95rem;
+      color: var(--gray-600);
+      line-height: 1.7;
+      margin-bottom: 24px;
+      font-style: italic;
+    }
+
+    .testimoni-author {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .testimoni-avatar {
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 700;
+      font-size: 0.85rem;
+      color: white;
+    }
+
+    .testimoni-avatar.av-1 { background: linear-gradient(135deg, var(--primary), #34D399); }
+    .testimoni-avatar.av-2 { background: linear-gradient(135deg, var(--water-blue), #60A5FA); }
+    .testimoni-avatar.av-3 { background: linear-gradient(135deg, var(--amber), #FBBF24); }
+
+    .testimoni-author-info h5 {
+      font-size: 0.9rem;
+      font-weight: 700;
+      color: var(--gray-900);
+    }
+
+    .testimoni-author-info span {
+      font-size: 0.78rem;
+      color: var(--gray-400);
+    }
+
+    /* ============================
+       11. BEFORE AFTER SECTION
+    ============================ */
+    .before-after {
+      position: relative;
+      padding: 100px 0;
+      background: linear-gradient(180deg, var(--gray-50) 0%, var(--sky-light) 50%, var(--primary-light) 100%);
+      overflow: hidden;
+    }
+
+    .before-after .section-header {
+      text-align: center;
+      margin-bottom: 60px;
+    }
+
+    .before-after .section-desc {
+      margin: 0 auto;
+    }
+
+    .ba-grid {
+      display: grid;
+      grid-template-columns: 1fr auto 1fr;
+      gap: 0;
+      align-items: center;
+      max-width: 900px;
+      margin: 0 auto;
+      position: relative;
+      z-index: 2;
+    }
+
+    .ba-card {
+      position: relative;
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      box-shadow: var(--shadow-lg);
+      transition: transform 0.4s ease;
+    }
+
+    .ba-card:hover {
+      transform: translateY(-6px);
+    }
+
+    .ba-card img {
+      width: 100%;
+      aspect-ratio: 3/4;
+      object-fit: cover;
+      display: block;
+    }
+
+    .ba-label {
+      position: absolute;
+      top: 20px;
+      left: 20px;
+      padding: 8px 18px;
+      border-radius: 50px;
+      font-size: 0.75rem;
+      font-weight: 800;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      z-index: 3;
+    }
+
+    .ba-label-before {
+      background: rgba(239, 68, 68, 0.9);
+      color: white;
+      backdrop-filter: blur(4px);
+    }
+
+    .ba-label-after {
+      background: rgba(0, 185, 134, 0.9);
+      color: white;
+      backdrop-filter: blur(4px);
+    }
+
+    .ba-card-overlay {
+      position: absolute;
+      inset: 0;
+      z-index: 1;
+      pointer-events: none;
+    }
+
+    .ba-card-before .ba-card-overlay {
+      background: linear-gradient(180deg, rgba(0,0,0,0.05) 0%, rgba(0,0,0,0.15) 100%);
+    }
+
+    .ba-card-after .ba-card-overlay {
+      background: linear-gradient(180deg, rgba(0,185,134,0.03) 0%, rgba(0,185,134,0.08) 100%);
+    }
+
+    .ba-card-caption {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      padding: 28px 24px 24px;
+      z-index: 2;
+    }
+
+    .ba-card-before .ba-card-caption {
+      background: linear-gradient(to top, rgba(0,0,0,0.6), transparent);
+    }
+
+    .ba-card-after .ba-card-caption {
+      background: linear-gradient(to top, rgba(0,120,80,0.55), transparent);
+    }
+
+    .ba-card-caption h4 {
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: white;
+      margin-bottom: 4px;
+    }
+
+    .ba-card-caption p {
+      font-size: 0.82rem;
+      color: rgba(255,255,255,0.8);
+      line-height: 1.5;
+    }
+
+    /* Arrow divider */
+    .ba-divider {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 0 20px;
+      z-index: 2;
+    }
+
+    .ba-divider-line {
+      width: 2px;
+      height: 60px;
+      background: linear-gradient(to bottom, transparent, var(--primary), transparent);
+      opacity: 0.3;
+    }
+
+    .ba-divider-circle {
+      width: 52px;
+      height: 52px;
+      border-radius: 50%;
+      background: var(--white);
+      border: 2.5px solid var(--primary);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--primary);
+      box-shadow: 0 4px 20px rgba(0,185,134,0.2);
+      margin: 8px 0;
+    }
+
+    .ba-divider-circle svg {
+      width: 22px;
+      height: 22px;
+      animation: arrow-bounce 1.5s ease-in-out infinite;
+    }
+
+    /* Shimmer effect on after card */
+    .ba-card-after::after {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 50%;
+      height: 100%;
+      background: linear-gradient(90deg, transparent, rgba(255,255,255,0.15), transparent);
+      z-index: 2;
+      animation: shimmer-line 3s ease-in-out infinite;
+    }
+
+    /* ============================
+       12. URGENCY SECTION
+    ============================ */
+    .urgensi {
+      position: relative;
+      padding: 80px 0;
+      background: linear-gradient(135deg, #FEF2F2 0%, #FFF7ED 50%, #FEF2F2 100%);
+      overflow: hidden;
+    }
+
+    .urgensi .container {
+      position: relative;
+      z-index: 2;
+    }
+
+    .urgensi-box {
+      max-width: 800px;
+      margin: 0 auto;
+      text-align: center;
+      background: rgba(255,255,255,0.8);
+      backdrop-filter: blur(8px);
+      border: 1.5px solid #FECACA;
+      border-radius: var(--radius-xl);
+      padding: 48px 40px;
+    }
+
+    .urgensi-icon {
+      width: 60px;
+      height: 60px;
+      border-radius: 50%;
+      background: var(--red-light);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 20px;
+      color: var(--red);
+    }
+
+    .urgensi-icon svg {
+      width: 28px;
+      height: 28px;
+    }
+
+    .urgensi h2 {
+      font-size: clamp(1.4rem, 3vw, 1.8rem);
+      font-weight: 800;
+      color: var(--gray-900);
+      margin-bottom: 16px;
+      line-height: 1.3;
+    }
+
+    .urgensi p {
+      font-size: 1.02rem;
+      color: var(--gray-600);
+      line-height: 1.75;
+      max-width: 600px;
+      margin: 0 auto;
+    }
+
+    /* ============================
+       13. BONUS SECTION
+    ============================ */
+    .bonus {
+      position: relative;
+      padding: 100px 0;
+      background: linear-gradient(180deg, var(--white), var(--primary-light));
+      overflow: hidden;
+    }
+
+    .bonus .container {
+      position: relative;
+      z-index: 2;
+    }
+
+    .bonus-card {
+      max-width: 900px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 0;
+      background: var(--white);
+      border-radius: var(--radius-xl);
+      overflow: hidden;
+      box-shadow: var(--shadow-lg);
+      border: 1.5px solid var(--primary-light);
+    }
+
+    .bonus-visual {
+      background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 48px 32px;
+      text-align: center;
+      color: white;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .bonus-visual::before {
+      content: '';
+      position: absolute;
+      width: 200px;
+      height: 200px;
+      border-radius: 50%;
+      background: rgba(255,255,255,0.08);
+      top: -50px;
+      right: -50px;
+    }
+
+    .bonus-visual::after {
+      content: '';
+      position: absolute;
+      width: 150px;
+      height: 150px;
+      border-radius: 50%;
+      background: rgba(255,255,255,0.05);
+      bottom: -30px;
+      left: -30px;
+    }
+
+    .bonus-visual h3 {
+      font-size: 1.6rem;
+      font-weight: 800;
+      margin-bottom: 8px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .bonus-visual p {
+      font-size: 0.9rem;
+      opacity: 0.85;
+      position: relative;
+      z-index: 1;
+    }
+
+    .bonus-visual .bonus-badge {
+      margin-top: 24px;
+      background: rgba(255,255,255,0.2);
+      backdrop-filter: blur(4px);
+      padding: 10px 24px;
+      border-radius: 50px;
+      font-weight: 700;
+      font-size: 0.85rem;
+      position: relative;
+      z-index: 1;
+      border: 1px solid rgba(255,255,255,0.3);
+    }
+
+    .bonus-details {
+      padding: 44px 36px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    .bonus-details h3 {
+      font-size: 1.25rem;
+      font-weight: 800;
+      color: var(--gray-900);
+      margin-bottom: 20px;
+    }
+
+    .bonus-list {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .bonus-list-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      font-size: 0.92rem;
+      color: var(--gray-600);
+      line-height: 1.6;
+    }
+
+    .bonus-list-item .check-icon {
+      width: 22px;
+      height: 22px;
+      min-width: 22px;
+      border-radius: 50%;
+      background: var(--primary-light);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--primary);
+      margin-top: 2px;
+    }
+
+    .bonus-list-item .check-icon svg {
+      width: 12px;
+      height: 12px;
+    }
+
+    /* ============================
+       14. CTA SECTION
+    ============================ */
+    .cta {
+      position: relative;
+      padding: 100px 0;
+      background: linear-gradient(160deg, var(--primary-deeper) 0%, var(--primary) 40%, #34D399 100%);
+      overflow: hidden;
+    }
+
+    .cta .container {
+      position: relative;
+      z-index: 2;
+      text-align: center;
+    }
+
+    .cta h2 {
+      font-size: clamp(1.8rem, 4vw, 2.8rem);
+      font-weight: 900;
+      color: white;
+      margin-bottom: 16px;
+      line-height: 1.15;
+    }
+
+    .cta p {
+      font-size: 1.08rem;
+      color: rgba(255,255,255,0.85);
+      max-width: 560px;
+      margin: 0 auto 40px;
+      line-height: 1.7;
+    }
+
+    .btn-whatsapp {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      background: white;
+      color: var(--primary-dark);
+      font-family: var(--font);
+      font-weight: 800;
+      font-size: 1.05rem;
+      padding: 18px 40px;
+      border-radius: 50px;
+      border: none;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      animation: pulse-gentle 2.5s ease-in-out infinite;
+      box-shadow: 0 8px 30px rgba(0,0,0,0.15);
+    }
+
+    .btn-whatsapp:hover {
+      transform: translateY(-3px) scale(1.03);
+      box-shadow: 0 12px 40px rgba(0,0,0,0.2);
+    }
+
+    .btn-whatsapp svg {
+      width: 24px;
+      height: 24px;
+      fill: #25D366;
+    }
+
+    .cta .bubble {
+      border-color: rgba(255,255,255,0.15);
+      background: radial-gradient(circle at 30% 30%, rgba(255,255,255,0.2), rgba(255,255,255,0.03));
+    }
+
+    /* ============================
+       15. GUARANTEE SECTION
+    ============================ */
+    .garansi {
+      position: relative;
+      padding: 80px 0;
+      background: var(--white);
+      overflow: hidden;
+    }
+
+    .garansi .container {
+      position: relative;
+      z-index: 2;
+    }
+
+    .garansi-box {
+      max-width: 800px;
+      margin: 0 auto;
+      text-align: center;
+      border: 2px solid var(--primary-light);
+      border-radius: var(--radius-xl);
+      padding: 48px 40px;
+      background: linear-gradient(135deg, rgba(230,249,243,0.3), rgba(255,255,255,0.8));
+    }
+
+    .garansi-shield {
+      width: 72px;
+      height: 72px;
+      border-radius: 50%;
+      background: var(--primary-light);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 20px;
+      color: var(--primary);
+    }
+
+    .garansi-shield svg {
+      width: 32px;
+      height: 32px;
+    }
+
+    .garansi h2 {
+      font-size: clamp(1.3rem, 3vw, 1.8rem);
+      font-weight: 800;
+      color: var(--gray-900);
+      margin-bottom: 14px;
+    }
+
+    .garansi p {
+      font-size: 1rem;
+      color: var(--gray-500);
+      line-height: 1.75;
+      max-width: 580px;
+      margin: 0 auto;
+    }
+
+    /* ============================
+       16. NB / INFO SECTION
+    ============================ */
+    .info-nb {
+      position: relative;
+      padding: 60px 0;
+      background: var(--gray-50);
+      overflow: hidden;
+    }
+
+    .info-nb .container {
+      position: relative;
+      z-index: 2;
+    }
+
+    .info-nb-box {
+      max-width: 700px;
+      margin: 0 auto;
+      background: var(--white);
+      border: 1.5px solid var(--gray-200);
+      border-radius: var(--radius-lg);
+      padding: 32px 36px;
+      display: flex;
+      gap: 20px;
+      align-items: flex-start;
+    }
+
+    .info-nb-icon {
+      width: 44px;
+      height: 44px;
+      min-width: 44px;
+      border-radius: 12px;
+      background: var(--water-light);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--water-blue);
+    }
+
+    .info-nb-icon svg {
+      width: 20px;
+      height: 20px;
+    }
+
+    .info-nb-text h4 {
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--gray-900);
+      margin-bottom: 8px;
+    }
+
+    .info-nb-text p {
+      font-size: 0.9rem;
+      color: var(--gray-500);
+      line-height: 1.7;
+    }
+
+    .info-nb-text p + p {
+      margin-top: 6px;
+    }
+
+    /* ============================
+       17. LOCATION SECTION
+    ============================ */
+    .lokasi {
+      position: relative;
+      padding: 100px 0;
+      background: var(--white);
+      overflow: hidden;
+    }
+
+    .lokasi .section-header {
+      text-align: center;
+      margin-bottom: 48px;
+    }
+
+    .lokasi .section-desc {
+      margin: 0 auto;
+    }
+
+    .lokasi-card {
+      max-width: 800px;
+      margin: 0 auto;
+      background: var(--gray-50);
+      border: 1.5px solid var(--gray-100);
+      border-radius: var(--radius-xl);
+      overflow: hidden;
+      position: relative;
+      z-index: 2;
+    }
+
+    .lokasi-map {
+      width: 100%;
+      height: 280px;
+      background: linear-gradient(135deg, var(--primary-light), var(--water-light));
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .lokasi-map-placeholder {
+      text-align: center;
+      color: var(--gray-400);
+    }
+
+    .lokasi-map-placeholder svg {
+      width: 48px;
+      height: 48px;
+      margin: 0 auto 12px;
+      opacity: 0.5;
+    }
+
+    .lokasi-map-placeholder p {
+      font-size: 0.85rem;
+    }
+
+    .lokasi-info {
+      padding: 32px;
+    }
+
+    .lokasi-address {
+      display: flex;
+      align-items: flex-start;
+      gap: 14px;
+      margin-bottom: 24px;
+    }
+
+    .lokasi-address-icon {
+      width: 40px;
+      height: 40px;
+      min-width: 40px;
+      border-radius: 10px;
+      background: var(--primary-light);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--primary);
+    }
+
+    .lokasi-address-icon svg {
+      width: 18px;
+      height: 18px;
+    }
+
+    .lokasi-address p {
+      font-size: 0.92rem;
+      color: var(--gray-600);
+      line-height: 1.65;
+    }
+
+    .btn-maps {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      background: var(--water-blue);
+      color: white;
+      font-family: var(--font);
+      font-weight: 700;
+      font-size: 0.9rem;
+      padding: 14px 28px;
+      border-radius: 50px;
+      border: none;
+      cursor: pointer;
+      transition: all 0.3s ease;
+    }
+
+    .btn-maps:hover {
+      background: #2563EB;
+      transform: translateY(-2px);
+      box-shadow: 0 8px 25px rgba(59,130,246,0.3);
+    }
+
+    .btn-maps svg {
+      width: 18px;
+      height: 18px;
+      fill: currentColor;
+    }
+
+    /* ============================
+       18. FOOTER
+    ============================ */
+    .footer {
+      background: var(--gray-900);
+      padding: 40px 0;
+    }
+
+    .footer .container {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .footer-brand {
+      color: rgba(255,255,255,0.5);
+      font-size: 0.85rem;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .footer-brand a {
+      color: rgba(255,255,255,0.8);
+      font-weight: 600;
+      transition: color 0.3s;
+    }
+
+    .footer-brand a:hover {
+      color: var(--primary);
+    }
+
+    .footer-logo {
+      height: 36px;
+      width: auto;
+      opacity: 0.8;
+      transition: opacity 0.3s;
+    }
+
+    .footer-logo:hover {
+      opacity: 1;
+    }
+
+    .footer-divider {
+      width: 1px;
+      height: 20px;
+      background: rgba(255,255,255,0.15);
+    }
+
+    .footer-copy {
+      color: rgba(255,255,255,0.35);
+      font-size: 0.78rem;
+    }
+
+    /* ============================
+       19. RESPONSIVE DESIGN
+    ============================ */
+    @media (max-width: 1024px) {
+      .benefit-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 768px) {
+      .hero .container {
+        grid-template-columns: 1fr;
+        gap: 40px;
+        text-align: center;
+      }
+
+      .hero-desc {
+        margin: 0 auto 36px;
+      }
+
+      .hero-buttons {
+        justify-content: center;
+      }
+
+      .hero-trust {
+        justify-content: center;
+      }
+
+      .hero-visual {
+        max-width: 400px;
+        margin: 0 auto;
+      }
+
+      .hero-float-card-1 {
+        right: 0;
+      }
+
+      .hero-float-card-2 {
+        left: 0;
+      }
+
+      .benefit-grid {
+        grid-template-columns: 1fr;
+        max-width: 400px;
+        margin: 0 auto;
+      }
+
+      .why-us .container {
+        grid-template-columns: 1fr;
+        gap: 40px;
+      }
+
+      .why-us-gallery {
+        max-width: 400px;
+        margin: 0 auto;
+      }
+
+      .testimoni-grid {
+        grid-template-columns: 1fr;
+        max-width: 440px;
+        margin: 0 auto;
+      }
+
+      /* Before After responsive */
+      .ba-grid {
+        grid-template-columns: 1fr;
+        gap: 0;
+      }
+
+      .ba-divider {
+        flex-direction: row;
+        padding: 16px 0;
+      }
+
+      .ba-divider-line {
+        width: 60px;
+        height: 2px;
+      }
+
+      .ba-card img {
+        aspect-ratio: 4/3;
+      }
+
+      .bonus-card {
+        grid-template-columns: 1fr;
+      }
+
+      .info-nb-box {
+        flex-direction: column;
+        text-align: center;
+        align-items: center;
+      }
+
+      .nav-cta span {
+        display: none;
+      }
+
+      .nav-cta {
+        padding: 10px 14px;
+      }
+
+      .lokasi-info {
+        padding: 24px;
+      }
+
+      .urgensi-box {
+        padding: 36px 24px;
+      }
+
+      .garansi-box {
+        padding: 36px 24px;
+      }
+
+      .bonus-details {
+        padding: 32px 24px;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .hero {
+        padding: 100px 0 60px;
+      }
+
+      .hero-title {
+        font-size: 1.85rem;
+      }
+
+      .hero-float-card {
+        display: none;
+      }
+
+      .btn-primary, .btn-secondary {
+        width: 100%;
+        justify-content: center;
+      }
+
+      .hero-buttons {
+        flex-direction: column;
+      }
+
+      .section-title {
+        font-size: 1.5rem;
+      }
+
+      .ba-card-caption {
+        padding: 20px 16px 16px;
+      }
+
+      .ba-card-caption h4 {
+        font-size: 0.92rem;
+      }
+
+      .ba-card-caption p {
+        font-size: 0.75rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ===================== NAVBAR ===================== -->
+  <nav class="navbar" id="navbar">
+    <div class="container">
+      <a href="#" class="nav-brand">
+        <div class="nav-brand-icon">MS</div>
+        <span>Maggi Shoescare</span>
+      </a>
+      <a href="https://wa.me/6281234567890?text=Halo%20Maggi%20Shoescare%2C%20saya%20ingin%20konsultasi" class="nav-cta" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+        <span>Hubungi Kami</span>
+      </a>
+    </div>
+  </nav>
+
+  <!-- ===================== HERO SECTION ===================== -->
+  <section class="hero" id="hero">
+    <div class="mist-effect" style="top: 20%;"></div>
+    <div class="mist-effect mist-effect-2" style="bottom: 10%;"></div>
+
+    <div class="water-effect" style="top: 10%; right: -5%; width: 400px; height: 400px;">
+      <div style="position:absolute; width:100%; height:100%; border-radius:50%; background: radial-gradient(circle, rgba(59,130,246,0.06), transparent 70%);"></div>
+    </div>
+
+    <div class="hero-bubbles">
+      <div class="bubble" style="width:60px; height:60px; top:15%; left:8%; animation-duration:7s; animation-delay:0s;"></div>
+      <div class="bubble bubble-blue" style="width:35px; height:35px; top:25%; right:12%; animation-duration:9s; animation-delay:1s;"></div>
+      <div class="bubble" style="width:45px; height:45px; bottom:20%; left:15%; animation-duration:8s; animation-delay:2s;"></div>
+      <div class="bubble bubble-blue" style="width:25px; height:25px; top:60%; right:8%; animation-duration:6s; animation-delay:0.5s;"></div>
+      <div class="bubble" style="width:50px; height:50px; top:40%; left:3%; animation-duration:10s; animation-delay:3s;"></div>
+      <div class="bubble bubble-blue" style="width:20px; height:20px; bottom:30%; right:20%; animation-duration:7.5s; animation-delay:1.5s;"></div>
+      <div class="bubble" style="width:30px; height:30px; top:70%; left:25%; animation-duration:8.5s; animation-delay:2.5s;"></div>
+      <div class="bubble bubble-blue" style="width:40px; height:40px; top:10%; right:30%; animation-duration:9.5s; animation-delay:0.8s;"></div>
+      <div class="ripple-circle" style="width:100px; height:100px; bottom:15%; right:15%; animation-delay:0s;"></div>
+      <div class="ripple-circle" style="width:60px; height:60px; top:50%; left:10%; animation-delay:2s;"></div>
+    </div>
+
+    <div class="container">
+      <div class="hero-content">
+        <div class="hero-badge">
+          <span class="hero-badge-dot"></span>
+          Spesialis Cuci Premium di Tasikmalaya
+        </div>
+        <h1 class="hero-title">
+          Kembalikan Kesegaran dan Keindahan Sepatu Serta Perlengkapan Anda
+          <span class="text-gradient">Seperti Baru</span>
+        </h1>
+        <p class="hero-desc">
+          Maggi Shoescare adalah spesialis jasa cuci premium di Tasikmalaya yang merawat barang kesayangan Anda dengan teknik khusus dan cairan pembersih yang aman untuk segala jenis material. Percayakan perawatan terbaik untuk sepatu, helm, dan tas Anda.
+        </p>
+        <div class="hero-buttons">
+          <a href="https://wa.me/6281234567890?text=Halo%20Maggi%20Shoescare%2C%20saya%20ingin%20konsultasi%20dan%20booking%20kuota%20cuci" class="btn-primary" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+            Konsultasi & Booking Kuota Cuci
+          </a>
+          <a href="#before-after" class="btn-secondary">
+            Lihat Hasil Nyata
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>
+          </a>
+        </div>
+        <div class="hero-trust">
+          <div class="hero-trust-avatars">
+            <span>R</span>
+            <span>D</span>
+            <span>H</span>
+          </div>
+          <span>Dipercaya ratusan pelanggan di Tasikmalaya</span>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="hero-image-wrapper">
+          <div class="hero-image-glow"></div>
+          <!--
+            AI INSTRUKSI: Ganti src di bawah dengan gambar "clean sneakers" dari Unsplash.
+            Kata kunci pencarian: "clean white sneakers on neutral background"
+          -->
+          <img
+            src="mg3.jpeg"
+            alt="Sepatu bersih hasil perawatan Maggi Shoescare"
+            class="hero-image-main"
+          >
+
+          <div class="hero-float-card hero-float-card-1">
+            <div class="float-card-icon green">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+            </div>
+            <div>
+              <div style="font-size:0.72rem; color:var(--gray-400);">Garansi</div>
+              <div style="color:var(--primary); font-weight:700;">Cuci Ulang</div>
+            </div>
+          </div>
+
+          <div class="hero-float-card hero-float-card-2">
+            <div class="float-card-icon blue">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            </div>
+            <div>
+              <div style="font-size:0.72rem; color:var(--gray-400);">Aman</div>
+              <div style="color:var(--water-blue); font-weight:700;">100%</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== BENEFIT SECTION ===================== -->
+  <section class="benefit" id="benefit">
+    <div class="foam-bg" style="top:-40px; right:-20px; width:250px; height:250px;">
+      <div class="bubble bubble-blue" style="width:70px; height:70px; top:10%; left:20%; animation-duration:8s;"></div>
+      <div class="bubble bubble-blue" style="width:45px; height:45px; top:50%; left:60%; animation-duration:10s; animation-delay:1s;"></div>
+      <div class="bubble bubble-blue" style="width:30px; height:30px; top:70%; left:30%; animation-duration:7s; animation-delay:2s;"></div>
+    </div>
+    <div class="foam-bg" style="bottom:-30px; left:-15px; width:200px; height:200px;">
+      <div class="bubble" style="width:50px; height:50px; top:20%; left:40%; animation-duration:9s; animation-delay:0.5s;"></div>
+      <div class="bubble" style="width:35px; height:35px; top:60%; left:20%; animation-duration:7.5s; animation-delay:1.5s;"></div>
+    </div>
+
+    <div class="container">
+      <div class="section-header">
+        <div class="section-label">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+          Keunggulan Jasa Kami
+        </div>
+        <h2 class="section-title">Perawatan Premium dengan Standar Terbaik</h2>
+        <p class="section-desc">Setiap proses pencucian kami dirancang untuk memberikan hasil maksimal tanpa merusak material asli barang kesayangan Anda.</p>
+      </div>
+
+      <div class="benefit-grid">
+        <div class="benefit-card">
+          <div class="benefit-icon icon-1">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+          </div>
+          <h3>Sabun Organik Khusus</h3>
+          <p>Menggunakan sabun pembersih organik yang ramah lingkungan dan aman untuk segala jenis material, dari kanvas hingga kulit premium.</p>
+        </div>
+
+        <div class="benefit-card">
+          <div class="benefit-icon icon-2">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="M21 21l-4.35-4.35"/><path d="M11 8v6"/><path d="M8 11h6"/></svg>
+          </div>
+          <h3>Teknik Cuci Sesuai Bahan</h3>
+          <p>Deep Clean dengan metode yang disesuaikan dengan jenis bahan barang. Setiap material mendapat perlakuan khusus untuk hasil terbaik.</p>
+        </div>
+
+        <div class="benefit-card">
+          <div class="benefit-icon icon-3">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg>
+          </div>
+          <h3>Pengeringan Aman</h3>
+          <p>Sistem pengeringan bertahap yang menjaga keutuhan lem dan struktur barang. Tanpa risiko lepas atau rusak akibat panas berlebih.</p>
+        </div>
+
+        <div class="benefit-card">
+          <div class="benefit-icon icon-4">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M23 18v1a3 3 0 0 1-3 3h-4a3 3 0 0 1-3-3v-1"/><path d="M13 14l4-4 4 4"/><path d="M17 10v8"/><rect x="1" y="3" width="15" height="13" rx="2"/><polyline points="8 8 11 11 8 14"/></svg>
+          </div>
+          <h3>Garansi Cuci Ulang</h3>
+          <p>Jika hasil belum memuaskan, kami memberikan garansi cuci ulang tanpa biaya tambahan. Kepuasan Anda adalah prioritas utama kami.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== WHY US SECTION ===================== -->
+  <section class="why-us" id="why-us">
+    <div class="water-effect" style="bottom:0; left:-5%; width:300px; height:300px;"></div>
+
+    <div class="container">
+      <div class="why-us-content">
+        <div class="section-label">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"/><path d="M12 17h.01"/></svg>
+          Mengapa Memilih Kami
+        </div>
+        <h2 class="section-title">Maggi Shoescare Bukan Sekadar Cuci Biasa</h2>
+        <p class="section-desc">Kami menggabungkan keahlian, ketelitian, dan produk terbaik untuk memastikan setiap barang yang kami tangani kembali dalam kondisi prima.</p>
+
+        <div class="why-us-list">
+          <div class="why-us-item">
+            <div class="why-us-item-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
+            </div>
+            <div>
+              <h4>Beragam Jenis Barang</h4>
+              <p>Mampu menangani berbagai jenis barang: Sepatu, Sandal, Helm Motor, hingga Tas dan Slingbag dengan perlakuan khusus masing-masing.</p>
+            </div>
+          </div>
+
+          <div class="why-us-item">
+            <div class="why-us-item-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+            </div>
+            <div>
+              <h4>Pengerjaan Mendetail</h4>
+              <p>Setiap barang dikerjakan secara mendetail satu-per-satu, bukan proses massal. Kami memastikan tidak ada titik kotor yang terlewatkan.</p>
+            </div>
+          </div>
+
+          <div class="why-us-item">
+            <div class="why-us-item-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3v18"/><path d="M18 3v18"/><path d="M6 8h12"/><path d="M6 16h12"/><path d="M6 12h12"/></svg>
+            </div>
+            <div>
+              <h4>Pewangi Antiseptik Khusus</h4>
+              <p>Menggunakan pewangi antiseptik khusus yang tidak hanya mengharumkan, tetapi juga membunuh bakteri dan jamur penyebab bau tidak sedap.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="why-us-gallery">
+        <!--
+          AI INSTRUKSI: Ganti src di bawah dengan gambar "motorcycle helmet" dari Unsplash.
+          Kata kunci pencarian: "motorcycle helmet clean product photo"
+        -->
+        <div class="why-us-gallery-item">
+          <img
+            src="mg1.jpeg"
+            alt="Helm motor bersih hasil perawatan Maggi Shoescare"
+          >
+        </div>
+        <!--
+          AI INSTRUKSI: Ganti src di bawah dengan gambar "leather bag" dari Unsplash.
+          Kata kunci pencarian: "leather bag product photo clean"
+        -->
+        <div class="why-us-gallery-item">
+          <img
+            src="mg2.jpeg"
+            alt="Tas kulit bersih hasil perawatan Maggi Shoescare"
+          >
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== TESTIMONI SECTION ===================== -->
+  <section class="testimoni" id="testimoni">
+    <div class="foam-bg" style="top:10%; left:-5%; width:180px; height:180px;">
+      <div class="bubble" style="width:40px; height:40px; top:20%; left:30%; animation-duration:8s;"></div>
+      <div class="bubble" style="width:25px; height:25px; top:60%; left:55%; animation-duration:6.5s; animation-delay:1s;"></div>
+    </div>
+
+    <div class="container">
+      <div class="section-header">
+        <div class="section-label">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+          Testimoni Pelanggan
+        </div>
+        <h2 class="section-title">Apa Kata Mereka Tentang Kami</h2>
+        <p class="section-desc">Dengarkan langsung pengalaman pelanggan yang sudah merasakan layanan perawatan premium dari Maggi Shoescare.</p>
+      </div>
+
+      <div class="testimoni-grid">
+        <div class="testimoni-card">
+          <div class="testimoni-stars">
+            <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          </div>
+          <blockquote>"Sepatu kuliahku yang sudah kusam dan berbau kini kembali bersih dan wangi semula. Prosesnya cepat dan hasilnya sangat memuaskan. Cocok buat mahasiswa seperti saya yang sepatunya dipakai tiap hari."</blockquote>
+          <div class="testimoni-author">
+            <div class="testimoni-avatar av-1">RA</div>
+            <div class="testimoni-author-info">
+              <h5>Rizky Ananda</h5>
+              <span>Mahasiswa, Tasikmalaya</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimoni-card">
+          <div class="testimoni-stars">
+            <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          </div>
+          <blockquote>"Koleksi sneakers langka saya ditangani dengan sangat hati-hati. Noda membandel di outsole hilang sempurna tanpa merusak material. Sangat recommended buat sesama pencinta sneakers!"</blockquote>
+          <div class="testimoni-author">
+            <div class="testimoni-avatar av-2">DS</div>
+            <div class="testimoni-author-info">
+              <h5>Dinda Safitri</h5>
+              <span>Sneaker Enthusiast</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimoni-card">
+          <div class="testimoni-stars">
+            <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            <svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          </div>
+          <blockquote>"Helm riding saya yang bau apek dan kotor dalam seketika kembali segar. Pewangi antiseptiknya benar-benar bikin helm jadi nyaman dipakai lagi. Terima kasih Maggi Shoescare!"</blockquote>
+          <div class="testimoni-author">
+            <div class="testimoni-avatar av-3">HW</div>
+            <div class="testimoni-author-info">
+              <h5>Hendra Wijaya</h5>
+              <span>Pengendara Motor Harian</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== BEFORE AFTER SECTION ===================== -->
+  <section class="before-after" id="before-after">
+    <!-- Decorative bubbles -->
+    <div class="bubble" style="width:55px; height:55px; top:12%; left:6%; animation-duration:9s;"></div>
+    <div class="bubble bubble-blue" style="width:30px; height:30px; top:20%; right:10%; animation-duration:7.5s; animation-delay:1s;"></div>
+    <div class="bubble" style="width:40px; height:40px; bottom:15%; left:12%; animation-duration:8s; animation-delay:2s;"></div>
+    <div class="bubble bubble-blue" style="width:22px; height:22px; bottom:25%; right:8%; animation-duration:10s; animation-delay:0.5s;"></div>
+
+    <!-- Water ripple decoration -->
+    <div class="ripple-circle" style="width:120px; height:120px; top:60%; right:5%; animation-delay:1s;"></div>
+
+    <div class="container">
+      <div class="section-header">
+        <div class="section-label">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+          Bukti Hasil Nyata
+        </div>
+        <h2 class="section-title">Lihat Perubahan Sebelum dan Sesudah</h2>
+        <p class="section-desc">Bukan sekadar janji. Berikut bukti nyata transformasi barang yang sudah kami tangani dengan proses perawatan premium.</p>
+      </div>
+
+      <div class="ba-grid">
+        <!-- BEFORE -->
+        <div class="ba-card ba-card-before">
+          <span class="ba-label ba-label-before">Sebelum</span>
+          <div class="ba-card-overlay"></div>
+          <!--
+            AI INSTRUKSI: Ganti src di bawah dengan gambar "dirty sneakers" dari Unsplash/Pexels.
+            Kata kunci pencarian: "dirty sneakers mud stained worn"
+            Pastikan gambar menunjukkan sepatu yang kotor/bernod sebelum dicuci.
+          -->
+          <img
+            src="before.jpeg"
+            alt="Sepatu kotor dan bernoda sebelum dicuci oleh Maggi Shoescare"
+          >
+          <div class="ba-card-caption">
+            <h4>Kondisi Sebelum Perawatan</h4>
+            <p>Sepatu kusam, bernoda membandel, berbau tidak sedap, dan jamur mulai tumbuh di beberapa bagian.</p>
+          </div>
+        </div>
+
+        <!-- DIVIDER -->
+        <div class="ba-divider">
+          <div class="ba-divider-line"></div>
+          <div class="ba-divider-circle">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg>
+          </div>
+          <div class="ba-divider-line"></div>
+        </div>
+
+        <!-- AFTER -->
+        <div class="ba-card ba-card-after">
+          <span class="ba-label ba-label-after">Sesudah</span>
+          <div class="ba-card-overlay"></div>
+          <!--
+            AI INSTRUKSI: Ganti src di bawah dengan gambar "clean white sneakers" dari Unsplash/Pexels.
+            Kata kunci pencarian: "clean white sneakers spotless fresh"
+            Pastikan gambar menunjukkan sepatu yang bersih dan segar setelah dicuci.
+          -->
+          <img
+            src="after.jpeg"
+            alt="Sepatu bersih dan segar setelah dicuci oleh Maggi Shoescare"
+          >
+          <div class="ba-card-caption">
+            <h4>Kondisi Sesudah Perawatan</h4>
+            <p>Kembali bersih mengkilap, wanginya segar, noda hilang sempurna, dan dilindungi lapisan anti-air.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== URGENSI SECTION ===================== -->
+  <section class="urgensi" id="urgensi">
+    <div class="bubble" style="width:30px; height:30px; top:15%; right:10%; animation-duration:7s; border-color:rgba(239,68,68,0.1); background:radial-gradient(circle at 30% 30%, rgba(255,255,255,0.7), rgba(239,68,68,0.04));"></div>
+    <div class="bubble" style="width:20px; height:20px; bottom:20%; left:12%; animation-duration:9s; border-color:rgba(239,68,68,0.08); background:radial-gradient(circle at 30% 30%, rgba(255,255,255,0.6), rgba(239,68,68,0.03));"></div>
+
+    <div class="container">
+      <div class="urgensi-box">
+        <div class="urgensi-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+        </div>
+        <h2>Jangan Tunda Perawatan Barang Kesayangan Anda</h2>
+        <p>Kotoran, noda, dan jamur yang dibiarkan terlalu lama pada sepatu maupun tas dapat merusak material asli secara permanen. Kerusakan yang terlanjur terjadi akan jauh lebih sulit dan mahal untuk diperbaiki. Segera rawat barang Anda sebelum terlambat.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== BONUS SECTION ===================== -->
+  <section class="bonus" id="bonus">
+    <div class="bubble" style="width:50px; height:50px; top:20%; left:5%; animation-duration:8s;"></div>
+    <div class="bubble bubble-blue" style="width:35px; height:35px; bottom:25%; right:8%; animation-duration:9.5s; animation-delay:1s;"></div>
+    <div class="bubble" style="width:25px; height:25px; top:60%; right:15%; animation-duration:7s; animation-delay:2s;"></div>
+
+    <div class="container">
+      <div class="section-header" style="text-align:center; margin-bottom:48px;">
+        <div class="section-label">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 12 20 22 4 22 4 12"/><rect x="2" y="7" width="20" height="5"/><line x1="12" y1="22" x2="12" y2="7"/><path d="M12 7H7.5a2.5 2.5 0 0 1 0-5C11 2 12 7 12 7z"/><path d="M12 7h4.5a2.5 2.5 0 0 0 0-5C13 2 12 7 12 7z"/></svg>
+          Penawaran Spesial
+        </div>
+        <h2 class="section-title">Bonus Eksklusif untuk Anda</h2>
+      </div>
+
+      <div class="bonus-card">
+        <div class="bonus-visual">
+          <h3>Bonus Spesial</h3>
+          <p>Untuk paket cuci lengkap tertentu</p>
+          <div class="bonus-badge">GRATIS</div>
+        </div>
+        <div class="bonus-details">
+          <h3>Dapatkan Bonus Tambahan yang Menarik</h3>
+          <div class="bonus-list">
+            <div class="bonus-list-item">
+              <div class="check-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+              </div>
+              <span><strong>Gratis Kantong Pelindung Sepatu (Dustbag)</strong> untuk setiap pencucian sepatu dengan paket lengkap. Lindungi sepatu Anda dari debu dan kotoran setelah dicuci.</span>
+            </div>
+            <div class="bonus-list-item">
+              <div class="check-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+              </div>
+              <span><strong>Free Cairan Anti-Air (Water-Repellent) Khusus</strong> untuk paket cuci lengkap. Melindungi permukaan sepatu dan tas dari cipratan air serta noda cair sehari-hari.</span>
+            </div>
+            <div class="bonus-list-item">
+              <div class="check-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+              </div>
+              <span>Promo berlaku selama persediaan masih ada. Segera booking kuota cuci Anda sekarang.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== CTA SECTION ===================== -->
+  <section class="cta" id="cta">
+    <div class="bubble" style="width:80px; height:80px; top:10%; left:5%; animation-duration:10s;"></div>
+    <div class="bubble" style="width:50px; height:50px; top:60%; right:8%; animation-duration:8s; animation-delay:1s;"></div>
+    <div class="bubble" style="width:35px; height:35px; bottom:15%; left:20%; animation-duration:7s; animation-delay:2s;"></div>
+    <div class="bubble" style="width:60px; height:60px; top:30%; right:25%; animation-duration:9s; animation-delay:0.5s;"></div>
+    <div class="bubble" style="width:25px; height:25px; bottom:35%; right:40%; animation-duration:11s; animation-delay:3s;"></div>
+
+    <div class="container">
+      <h2>Siap Mengembalikan Kesegaran Barang Kesayangan Anda?</h2>
+      <p>Konsultasikan kebutuhan perawatan sepatu, helm, dan tas Anda sekarang. Tim Maggi Shoescare siap membantu memberikan perawatan terbaik.</p>
+      <a href="https://wa.me/6281234567890?text=Halo%20Maggi%20Shoescare%2C%20saya%20ingin%20konsultasi%20dan%20booking%20kuota%20cuci" class="btn-whatsapp" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+        Konsultasi & Booking Kuota Cuci
+      </a>
+    </div>
+  </section>
+
+  <!-- ===================== GARANSI SECTION ===================== -->
+  <section class="garansi" id="garansi">
+    <div class="container">
+      <div class="garansi-box">
+        <div class="garansi-shield">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><polyline points="9 12 11 14 15 10"/></svg>
+        </div>
+        <h2>Garansi Kepuasan Pelanggan</h2>
+        <p>Kami memberikan <strong>Garansi Cuci Ulang Gratis</strong> jika masih ada noda yang tertinggal atau bau kurang sedap setelah proses pencucian selesai. Kepercayaan Anda adalah komitmen kami untuk selalu memberikan hasil terbaik.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== NB / INFO SECTION ===================== -->
+  <section class="info-nb" id="info">
+    <div class="container">
+      <div class="info-nb-box">
+        <div class="info-nb-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+        </div>
+        <div class="info-nb-text">
+          <h4>Informasi Estimasi Waktu Pengerjaan</h4>
+          <p>Pengerjaan reguler membutuhkan waktu <strong>2 hingga 3 hari kerja</strong> untuk memastikan proses pencucian dan pengeringan berjalan sempurna.</p>
+          <p>Bagi Anda yang membutuhkan hasil lebih cepat, tersedia <strong>layanan express 1 hari jadi</strong> dengan biaya tambahan yang terjangkau. Hubungi kami untuk informasi lebih lanjut.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== LOKASI SECTION ===================== -->
+  <section class="lokasi" id="lokasi">
+    <div class="water-effect" style="top:-10%; right:-8%; width:250px; height:250px;"></div>
+    <div class="bubble" style="width:40px; height:40px; bottom:10%; left:5%; animation-duration:8s;"></div>
+
+    <div class="container">
+      <div class="section-header">
+        <div class="section-label">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          Lokasi Kami
+        </div>
+        <h2 class="section-title">Temukan Maggi Shoescare</h2>
+        <p class="section-desc">Kunjungi workshop kami langsung untuk konsultasi dan antar-jemput barang yang akan dirawat.</p>
+      </div>
+
+      <div class="lokasi-card">
+        <div class="lokasi-map">
+          <div class="lokasi-map-placeholder">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            <p>Peta lokasi Maggi Shoescare</p>
+          </div>
+        </div>
+        <div class="lokasi-info">
+          <div class="lokasi-address">
+            <div class="lokasi-address-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            </div>
+            <p>
+              <strong>Maggi Shoescare</strong><br>
+              Jl. Letkol Komir Kartaman Gg Lengkong Pasantren,<br>
+              Dekat Masjid Nurul Huda,<br>
+              Kota Tasikmalaya, Jawa Barat, Indonesia 46111
+            </p>
+          </div>
+          <a href="https://www.google.com/maps/search/Jl.+Letkol+Komir+Kartaman+Gg+Lengkong+Pasantren+Tasikmalaya+46111/" class="btn-maps" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            Lihat Lokasi Maggi Shoescare via Maps
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-brand">
+        <a href="https://pmb.stmik-dci.ac.id/" target="_blank" rel="noopener">
+          <img
+            src="https://pmb.stmik-dci.ac.id/wp-content/uploads/2021/07/1.png"
+            alt="Logo Kampus STMIK DCI"
+            class="footer-logo"
+          >
+        </a>
+        <div class="footer-divider"></div>
+        <span>Dibuat oleh <a href="#">Randi Rizki Sudrajat</a></span>
+      </div>
+      <div class="footer-copy">
+        Maggi Shoescare 2025. Hak Cipta Dilindungi.
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===================== MINIMAL JAVASCRIPT ===================== -->
+  <script>
+    // Navbar scroll effect
+    (function() {
+      var navbar = document.getElementById('navbar');
+      var scrolled = false;
+
+      function onScroll() {
+        var scrollTop = window.pageYOffset || document.documentElement.scrollTop;
+        if (scrollTop > 50 && !scrolled) {
+          navbar.classList.add('scrolled');
+          scrolled = true;
+        } else if (scrollTop <= 50 && scrolled) {
+          navbar.classList.remove('scrolled');
+          scrolled = false;
+        }
+      }
+
+      window.addEventListener('scroll', onScroll, { passive: true });
+      onScroll();
+    })();
+  </script>
+
+</body>
+</html>
